@@ -1,0 +1,60 @@
+SAMPLE OUTPUT :
+
+//Test Case 1
+Enter atoi the string:
+12345
+Enter atof the string:
+123.45
+
+atoi of 12345
+atof of 123.45
+
+
+//Test Case 2:
+Enter atoi the string:
+-456
+Enter atof the string:
+-45.67
+
+atoi of -456
+atof of -45.67
+
+
+//Test Case 3:
+Enter atoi the string:
+0
+Enter atof the string:
+0.0
+
+atoi of 0
+atof of 0.00
+
+
+//Test Case 4:
+Enter atoi the string:
++789
+Enter atof the string:
++78.90
+
+atoi of 789
+atof of 78.90
+
+
+//Test Case 5:
+Enter atoi the string:
+123abc
+Enter atof the string:
+45.67xyz
+
+atoi of 123
+atof of 45.67
+
+
+//Test Case 6:
+Enter atoi the string:
+   -123
+Enter atof the string:
+   -12.34
+
+atoi of -123
+atof of -12.34
