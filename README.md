@@ -1,4 +1,4 @@
-This project implements custom versions of the `atoi()` and `atof()` functions in C without using the standard library conversion functions.   
+This project implements of the `atoi()` and `atof()` functions in C without using the standard library function.   
 
 1, Start run time the string from the first character.  
 2, Skip leading spaces and tabs.     
@@ -6,6 +6,7 @@ This project implements custom versions of the `atoi()` and `atof()` functions i
 4, Read each digit while it is between `0` and `9`.    
 5, Convert each character into its numeric value using.   
    s[i] - '0'
+   
 6, Build the integer using:
   r = r * 10 + digit
 7, Apply the sign to the final result.
